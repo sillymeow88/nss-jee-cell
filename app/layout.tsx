@@ -18,7 +18,7 @@ export default function RootLayout({
         <Navbar />
         <main className="flex-grow">{children}</main>
         <footer className="bg-slate-900 text-slate-400 text-sm py-6 text-center mt-12">
-          <p>© {new Date().getFullYear()} NSS JEE Cell. Free Education & Mentorship Initiative.</p>
+          <p>© 2026 NSS JEE Cell. Free Education & Mentorship Initiative.</p>
         </footer>
       </body>
     </html>
